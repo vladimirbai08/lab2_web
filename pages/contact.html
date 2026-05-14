@@ -1,32 +1,55 @@
-<!DOCTYPE html>
-<html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Контакти</title>
-  </head>
-  <body>
-    <header><h1>Контакти</h1></header>
-    <main>
-      <h3>Телефони</h3>
-      <ul>
-        <li><strong>Довідкова:</strong><br />+38 (057) 707-66-00</li>
-        <li>
-          <strong>Цeнтральна приймальні комісія:</strong><br />+38 (057)
-          707-66-34
-        </li>
-        <li><strong>Факс:</strong><br />+38 (057) 707-66-01</li>
-        <li><strong>Приймальня ректора:</strong><br />+38 (057) 700-15-64</li>
-      </ul>
+<!-- pages/contact.html --> 
+<!DOCTYPE html> 
+<html lang="uk"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Контакти</title> 
+</head> 
+<body> 
+    <header> 
+        <h1>Контакти</h1> 
+        <nav> 
+            <ul> 
+                <li><a href="../index.html">Головна</a></li> 
+                <li><a href="blog.html">Блог</a></li> 
+                <li><a href="contact.html">Контакти</a></li> 
+            </ul> 
+        </nav> 
+    </header> 
+     
+    <main> 
+        <section> 
+            <h2>Наші контакти</h2> 
+            <address> 
+                <p><strong>Адреса:</strong> м. Харків, вул. Прикладна, 1</p> 
+                <p><strong>Телефон:</strong> <a href="tel:+380123456789">+380 12 345 67 89</a></p> 
+                <p><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a></p> 
+            </address> 
+        </section>
+
+        <section> 
+            <h2>Форма зворотного зв'язку</h2> 
+            <form action="#" method="post"> 
+                <p> 
+                    <label for="name">Ім'я:</label> 
+                    <input type="text" id="name" name="name" required> 
+                </p> 
+                <p> 
+                    <label for="email">Email:</label> 
+                    <input type="email" id="email" name="email" required> 
+                </p> 
+                <p> 
+                    <label for="message">Повідомлення:</label> 
+                    <textarea id="message" name="message" rows="5" required></textarea> 
+                </p> 
+                <button type="submit">Надіслати</button> 
+            </form> 
+        </section> 
     </main>
-    <div>
-      <ul>
-        <li><a href="../index.html">Головна</a></li>
-        <li><a href="about.html">Про кафедру</a></li>
-      </ul>
-    </div>
-    <footer>
-      <p>&#169; 2026 НТУ «ХПІ»</p>
+
+    <footer> 
+        <p>&copy; 2026 НТУ «ХПІ». Контакти</p>
     </footer>
-  </body>
-</html>
+</body> 
+</html> 
